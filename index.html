@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Политика конфиденциальности приложения Cappy</title>
+<meta name="description" content="Какие данные обрабатывает приложение Cappy, где они хранятся и кому передаются.">
+<style>
+:root { --bg:#f6f7fb; --card:#ffffff; --text:#1c1c1e; --muted:#6b6b72; --line:#e3e4ea; --accent:#2f6fde; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#111214; --card:#1c1d20; --text:#f2f2f4; --muted:#a1a1a8; --line:#2c2d31; --accent:#6ea0ff; }
+}
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text);
+  font:16px/1.6 -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif; }
+main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
+h1 { font-size:28px; line-height:1.25; margin:0 0 8px; }
+h2 { font-size:20px; margin:36px 0 10px; }
+p, li { margin:0 0 12px; }
+ul { padding-left:22px; margin:0 0 12px; }
+.meta { color:var(--muted); margin-bottom:24px; }
+a { color:var(--accent); word-break:break-word; }
+.table { overflow-x:auto; margin:8px 0 16px; border:1px solid var(--line); border-radius:12px; background:var(--card); }
+table { border-collapse:collapse; width:100%; min-width:560px; font-size:14px; }
+th, td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--line); }
+tr:last-child td { border-bottom:none; }
+th { color:var(--muted); font-weight:600; }
+</style>
+</head>
+<body>
+<main>
+<h1>Политика конфиденциальности приложения Cappy</h1>
+<p class="meta">Редакция от 8 октября 2026 г.</p>
+<p>Cappy — приложение для напоминаний о приёме лекарств. Мы сделали его так, чтобы ваши данные о здоровье не покидали телефон. В этой политике описано, какие данные приложение обрабатывает, где они хранятся и кому передаются.</p>
+<p>Оператор: <strong>Нурлан Унгарбаев</strong>, связаться с нами можно по адресу <strong><a href="mailto:nurlanungarbaev98@gmail.com">nurlanungarbaev98@gmail.com</a></strong>.</p>
+<h2>1. Данные, которые остаются на вашем устройстве</h2>
+<p>Всё, что вы вводите в приложение, хранится только в памяти телефона. На наши серверы эти данные не отправляются, а аккаунта в Cappy нет:</p>
+<ul><li>лекарства: название, дозировка, форма выпуска, расписание, заметки;</li><li>история приёмов: что принято, что пропущено, а что отложено;</li><li>профиль: имя, email и дата рождения, если вы их указали;</li><li>настройки приложения.</li></ul>
+<p>Напоминания о приёме — это локальные уведомления. Их планирует сам телефон, без участия сервера.</p>
+<p>Если вы удалите приложение, эти данные удалятся вместе с ним. Мы не можем их восстановить, потому что у нас их нет.</p>
+<p><strong>Отчёт для врача.</strong> Когда вы нажимаете «Поделиться», приложение формирует отчёт и передаёт его в системное меню «Поделиться». Куда отправить отчёт, решаете вы. Сами мы его не получаем.</p>
+<h2>2. Данные, которые передаются сторонним сервисам</h2>
+<p>Чтобы приложение работало стабильно, а подписка оформлялась, мы пользуемся сервисами других компаний. Им уходят только технические данные. Названия лекарств, дозировки, история приёмов и данные профиля не передаются никому.</p>
+<div class="table"><table><thead><tr><th>Сервис</th><th>Зачем</th><th>Какие данные</th></tr></thead><tbody><tr><td>Firebase Analytics (Google)</td><td>понять, какими функциями пользуются</td><td>события вида «открыт экран», «приём отмечен», «изменена настройка»; вместо идентификатора лекарства — его хеш; модель устройства, версия ОС и приложения, страна, идентификатор установки</td></tr><tr><td>Firebase Crashlytics (Google)</td><td>находить и исправлять сбои</td><td>отчёт о сбое: стек вызовов, модель устройства, версия ОС и приложения, идентификатор установки</td></tr><tr><td>Firebase Cloud Messaging (Google)</td><td>присылать служебные уведомления, например об обновлении расписания</td><td>токен устройства для доставки уведомлений</td></tr><tr><td>Firebase Remote Config (Google)</td><td>включать функции и сообщать о новых версиях без обновления приложения</td><td>идентификатор установки, версия приложения, платформа</td></tr><tr><td>RevenueCat</td><td>оформлять подписку и проверять её статус</td><td>анонимный идентификатор покупателя, история покупок и подписок в приложении, страна магазина</td></tr><tr><td>App Store (Apple) / Google Play (Google)</td><td>принимать оплату подписки</td><td>платёжные данные вы передаёте магазину напрямую, нам они недоступны</td></tr></tbody></table></div>
+<p>Серверы этих сервисов могут находиться за пределами Российской Федерации, в том числе в США и странах ЕС. Пользуясь приложением, вы соглашаетесь на такую трансграничную передачу перечисленных технических данных.</p>
+<p>Как эти компании обращаются с данными, описано в их политиках:</p>
+<ul><li>Google (Firebase): <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li><li>RevenueCat: <a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a></li><li>Apple: <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></li><li>Google Play: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li></ul>
+<h2>3. Чего мы не делаем</h2>
+<ul><li>не продаём данные и не передаём их рекламным сетям;</li><li>не показываем рекламу;</li><li>не собираем геолокацию, контакты, фото и файлы;</li><li>не отправляем на свои серверы сведения о вашем здоровье.</li></ul>
+<h2>4. Подписка</h2>
+<p>Cappy работает по подписке. Первые 3 дня бесплатны, если вы раньше не пользовались пробным периодом. Подписку оформляет App Store или Google Play, и он же её продлевает. Чтобы подписка не продлилась, отмените её в настройках подписок магазина не позднее чем за 24 часа до конца текущего периода.</p>
+<h2>5. Дети</h2>
+<p>Приложение не предназначено для детей младше 14 лет. Мы сознательно не собираем данные детей.</p>
+<h2>6. Ваши права</h2>
+<p>Вы можете:</p>
+<ul><li>удалить все данные из приложения, удалив само приложение;</li><li>запретить уведомления в настройках телефона;</li><li>потребовать от нас сведения о технических данных, которые обрабатывают перечисленные сервисы, а также их удаления. Для этого напишите на <strong><a href="mailto:nurlanungarbaev98@gmail.com">nurlanungarbaev98@gmail.com</a></strong>.</li></ul>
+<p>Мы отвечаем на обращения в течение 30 дней.</p>
+<h2>7. Изменения политики</h2>
+<p>Если политика изменится, мы обновим эту страницу и дату редакции в её начале.</p>
+<h2>8. Контакты</h2>
+<p>По вопросам о данных пишите на <strong><a href="mailto:nurlanungarbaev98@gmail.com">nurlanungarbaev98@gmail.com</a></strong>.</p>
+</main>
+</body>
+</html>
